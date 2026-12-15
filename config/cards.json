@@ -1,0 +1,16 @@
+{
+  "cards": [
+    {
+      "id": 1,
+      "name": "模板卡片",
+      "description": "示例卡片描述文本，可替换为实际内容。",
+      "url": "#",
+      "image": "",
+      "category": "示例分类",
+      "tags": ["示例标签", "模板"],
+      "icon": "🧩",
+      "link_label": "示例链接",
+      "info_label": "示例信息"
+    }
+  ]
+}

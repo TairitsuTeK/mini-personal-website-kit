@@ -1,0 +1,17 @@
+{
+  "id": "preset",
+  "label": "预设",
+  "icon": "fa-layer-group",
+  "open": true,
+  "items": [
+    {
+      "type": "segmented",
+      "id": "presetGroup",
+      "data_attr": "preset",
+      "key": "preset",
+      "options": [
+        {"value": "default", "label": "默认", "selected": true}
+      ]
+    }
+  ]
+}

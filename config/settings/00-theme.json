@@ -1,0 +1,19 @@
+{
+  "id": "theme",
+  "label": "主题",
+  "icon": "fa-palette",
+  "open": true,
+  "items": [
+    {
+      "type": "segmented",
+      "id": "themeGroup",
+      "data_attr": "theme",
+      "key": "theme",
+      "options": [
+        {"value": "auto", "label": "跟随系统"},
+        {"value": "light", "label": "浅色"},
+        {"value": "dark", "label": "深色"}
+      ]
+    }
+  ]
+}

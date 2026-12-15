@@ -1,0 +1,52 @@
+{
+  "cards": [
+    {
+      "id": 2,
+      "name": "示例新卡片",
+      "description": "示例卡片描述文本。",
+      "url": "/demo",
+      "category": "示例分类",
+      "tags": ["示例", "模板"],
+      "icon": "🧩"
+    }
+  ],
+  "pages": [
+    {
+      "id": "demo",
+      "title": "示例新页面",
+      "route": "/demo",
+      "nav_label": "示例新页面",
+      "nav_icon": "fa-file",
+      "with_card": true,
+      "name": "示例卡片页面",
+      "description": "示例卡片页面描述文本。",
+      "category": "示例分类",
+      "tags": ["示例", "页面"],
+      "icon": "🧩"
+    }
+  ],
+  "sections": [
+    {
+      "id": "demo-section",
+      "title": "示例栏目",
+      "label": "示例栏目",
+      "icon": "fa-circle-info",
+      "kicker": "Sample",
+      "content": "示例栏目文本，请编辑配置补充内容。",
+      "keywords": "示例 栏目"
+    }
+  ],
+  "settings": [
+    {
+      "group": "custom",
+      "group_label": "自定义设置",
+      "group_icon": "fa-sliders",
+      "id": "switchExample",
+      "key": "example",
+      "label": "示例开关",
+      "type": "toggle",
+      "default": true,
+      "effect_class": "example-enabled"
+    }
+  ]
+}

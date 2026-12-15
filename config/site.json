@@ -1,0 +1,21 @@
+{
+  "profile": "template",
+  "brand": {
+    "title": "示例站点",
+    "subtitle": "Sample Site",
+    "icon": "fa-cube"
+  },
+  "meta": {
+    "title": "示例站点 · 模板页面",
+    "description": "示例页面描述文本。",
+    "theme_color": "#f4f4f9",
+    "dark_color": "#14131f"
+  },
+  "footer": {
+    "lines": ["© 2026 示例站点 · 示例页脚文本"],
+    "version": "1.0.0"
+  },
+  "home": {
+    "active_section": "home"
+  }
+}

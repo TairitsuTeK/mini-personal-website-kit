@@ -1,0 +1,15 @@
+{
+  "pages": [
+    {
+      "id": "index",
+      "title": "示例站点 · 模板页面",
+      "route": "/",
+      "template": "index.html",
+      "auto": false,
+      "nav": {
+        "label": "首页",
+        "icon": "fa-house"
+      }
+    }
+  ]
+}

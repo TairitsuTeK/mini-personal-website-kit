@@ -1,0 +1,31 @@
+{
+  "id": "home",
+  "nav": {
+    "label": "首页",
+    "icon": "fa-house"
+  },
+  "type": "landing",
+  "data": {
+    "badge": "示例标签文本",
+    "title_lines": [
+      {"text": "示例标题"}
+    ],
+    "description": "这里是示例页面说明文本，仅用于展示页面模板结构，可在实际项目中替换为自定义内容。",
+    "actions": [
+      {
+        "label": "示例按钮",
+        "icon": "fa-circle-info",
+        "href": "#cards",
+        "variant": "primary"
+      }
+    ],
+    "stats": [],
+    "cards": {
+      "id": "cards",
+      "kicker": "Sample",
+      "heading": "示例区域",
+      "count": false,
+      "container_id": "cardsContainer"
+    }
+  }
+}
