@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" id="themeColorMeta" content="#f4f4f9">
+    <title>示例站点 · 模板页面</title>
+    <meta name="description" content="示例页面描述文本。">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/static/css/site.css">
+    <script>
+        (function () {
+            try {
+                var raw = localStorage.getItem('site-settings');
+                var s = raw ? JSON.parse(raw) : {};
+                var theme = s.theme || localStorage.getItem('theme') || 'auto';
+                var dark = theme === 'auto'
+                    ? (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
+                    : theme === 'dark';
+                if (dark) document.documentElement.classList.add('dark-mode');
+            } catch (e) { }
+        })();
+    </script>
+</head>
+<body class="layout-balanced">
+    <header class="topbar">
+        <a class="brand" href="/" title="示例站点">
+            <div class="brand-logo"><i class="fas fa-cube"></i></div>
+            <div class="brand-text">
+                <span class="brand-title">示例站点</span>
+                <span class="brand-sub">Sample Site</span>
+            </div>
+        </a>
+        <nav class="nav-center">
+            <a class="nav-pill active" href="/"><i class="fas fa-house"></i><span>首页</span></a>
+        </nav>
+        <div class="topbar-actions">
+            <button class="icon-btn" id="settingsBtn" title="设置"><i class="fas fa-sliders"></i></button>
+            <button class="icon-btn spin" id="themeToggle" title="切换深浅色"><i class="fas fa-moon" id="themeIcon"></i></button>
+        </div>
+    </header>
+
+    <main class="page">
+        <div class="hero">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                <span>示例标签文本</span>
+            </div>
+            <h1>示例标题</h1>
+            <p>这里是示例页面说明文本，仅用于展示页面模板结构，可在实际项目中替换为自定义内容。</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#card"><i class="fas fa-circle-info"></i><span>示例按钮</span></a>
+            </div>
+        </div>
+
+        <div class="section-head" id="card">
+            <div class="section-title">
+                <span class="section-kicker">Sample</span>
+                <h2 class="section-heading">示例区域</h2>
+            </div>
+        </div>
+        <div class="card-grid">
+            <article class="site-card">
+                <div class="site-cover">
+                    <span class="category-chip">{{ card.category }}</span>
+                    <div class="site-icon-float">{{ card.icon }}</div>
+                </div>
+                <div class="site-body">
+                    <h3 class="site-title">{{ card.name }}</h3>
+                    <p class="site-desc">{{ card.description }}</p>
+                    <div class="site-tags">
+                        {% for tag in card.tags %}<span class="site-tag">{{ tag }}</span>{% endfor %}
+                    </div>
+                    <div class="site-footer">
+                        <a href="{{ card.url }}" class="visit-link"><span>示例链接</span> <i class="fas fa-arrow-up-right-from-square"></i></a>
+                        <span class="info-chip"><i class="fas fa-link"></i> 示例信息</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <footer class="footer">
+            <p>© 2026 示例站点 · 示例页脚文本</p>
+        </footer>
+    </main>
+
+    <div class="settings-overlay" id="settingsOverlay"></div>
+    <aside class="settings-drawer" id="settingsDrawer" aria-label="设置">
+        <div class="settings-header">
+            <h2><i class="fas fa-sliders"></i> <span>设置</span></h2>
+            <button class="settings-close" id="settingsClose" title="关闭"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="settings-body">
+            <details class="settings-group" open>
+                <summary>
+                    <span class="sg-label"><i class="fas fa-palette"></i>主题</span>
+                </summary>
+                <div class="sg-content">
+                    <div class="seg" id="themeGroup">
+                        <button class="seg-btn" type="button" data-theme="auto">跟随系统</button>
+                        <button class="seg-btn" type="button" data-theme="light">浅色</button>
+                        <button class="seg-btn" type="button" data-theme="dark">深色</button>
+                    </div>
+                </div>
+            </details>
+            <details class="settings-group" open>
+                <summary>
+                    <span class="sg-label"><i class="fas fa-layer-group"></i>预设</span>
+                </summary>
+                <div class="sg-content">
+                    <div class="seg" id="presetGroup">
+                        <button class="seg-btn selected" type="button" data-preset="default">默认</button>
+                    </div>
+                </div>
+            </details>
+        </div>
+        <div class="settings-footer">
+            <button class="settings-btn" id="settingsReset">
+                <i class="fas fa-rotate-left"></i> 恢复默认
+            </button>
+            <button class="settings-btn primary" id="settingsDone">
+                <i class="fas fa-check"></i> 完成
+            </button>
+        </div>
+    </aside>
+
+    <script src="/static/js/site.js"></script>
+</body>
+</html>
